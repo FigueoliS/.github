@@ -1,38 +1,24 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
-  <img alt="Figueoli'S — software para quem vende de porta em porta" src="./banner-light.svg">
+  <img alt="Figueoli'S — engenharia de software sob medida" src="./banner-light.svg">
 </picture>
 
-### Software para quem vende de porta em porta
+### Engenharia de software sob medida
 
-A revenda direta ainda corre no papel: ficha preenchida à mão, foto do RG no WhatsApp, o mesmo dado digitado duas vezes no portal da marca. A gente tira esse trabalho do caminho.
-
-![Next.js](https://img.shields.io/badge/Next.js-1F5B4B?style=flat-square&logo=nextdotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-1F5B4B?style=flat-square&logo=nestjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-1F5B4B?style=flat-square&logo=typescript&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-1F5B4B?style=flat-square&logo=mongodb&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-1F5B4B?style=flat-square&logo=stripe&logoColor=white)
-![Extensão Chrome](https://img.shields.io/badge/Extens%C3%A3o%20Chrome-F2C14E?style=flat-square&logo=googlechrome&logoColor=163F35)
+Sistemas web do primeiro formulário ao deploy: API, painel, integração com o que já existe e a esteira que mantém tudo de pé. São Paulo, Brasil.
 
 ---
 
-## 🗂️ Fichário
-
-Cadastro de revendedoras sem papel, do formulário ao portal da marca.
+## 🧰 Stack
 
 | | |
 |---|---|
-| **Site da cliente** | Preenche a ficha pelo celular, anexa os documentos pela câmera e acompanha o andamento pelo protocolo. |
-| **Painel da líder** | Recebe, confere, pede correção de campos específicos e aprova. Exporta em PDF ou Excel. |
-| **Preenchedor Tupper** | Extensão do Chrome que leva a ficha aprovada para o portal da marca e anexa os documentos. |
-
-**Como funciona**
-
-```
-Cliente preenche  →  Líder confere  →  Correção, se precisar  →  Aprovada  →  Portal preenchido
-```
-
-A correção não devolve a ficha inteira: a líder marca só os campos errados, e a cliente recebe um link que abre exatamente esses campos.
+| **Back-end** | ![Node.js](https://img.shields.io/badge/Node.js-1F5B4B?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-1F5B4B?style=flat-square&logo=nestjs&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-1F5B4B?style=flat-square&logo=springboot&logoColor=white) ![Python](https://img.shields.io/badge/Python-1F5B4B?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-1F5B4B?style=flat-square&logo=typescript&logoColor=white) ![API REST](https://img.shields.io/badge/API%20REST-1F5B4B?style=flat-square) ![GraphQL](https://img.shields.io/badge/GraphQL-1F5B4B?style=flat-square&logo=graphql&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-1F5B4B?style=flat-square&logo=apachekafka&logoColor=white) |
+| **Front-end** | ![Next.js](https://img.shields.io/badge/Next.js-1F5B4B?style=flat-square&logo=nextdotjs&logoColor=white) ![AngularJS](https://img.shields.io/badge/AngularJS-1F5B4B?style=flat-square&logo=angular&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-1F5B4B?style=flat-square&logo=react&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-1F5B4B?style=flat-square&logo=tailwindcss&logoColor=white) ![Styled-components](https://img.shields.io/badge/Styled--components-1F5B4B?style=flat-square&logo=styledcomponents&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-1F5B4B?style=flat-square&logo=html5&logoColor=white) ![jQuery](https://img.shields.io/badge/jQuery-1F5B4B?style=flat-square&logo=jquery&logoColor=white) |
+| **Dados** | ![MongoDB](https://img.shields.io/badge/MongoDB-1F5B4B?style=flat-square&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1F5B4B?style=flat-square&logo=postgresql&logoColor=white) ![TypeORM](https://img.shields.io/badge/TypeORM-1F5B4B?style=flat-square&logo=typeorm&logoColor=white) ![UML](https://img.shields.io/badge/Modelagem%20UML-1F5B4B?style=flat-square) |
+| **Infra e qualidade** | ![Terraform](https://img.shields.io/badge/Terraform-1F5B4B?style=flat-square&logo=terraform&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-1F5B4B?style=flat-square&logo=kubernetes&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1F5B4B?style=flat-square&logo=githubactions&logoColor=white) ![Cypress](https://img.shields.io/badge/Cypress-1F5B4B?style=flat-square&logo=cypress&logoColor=white) ![Jest](https://img.shields.io/badge/Testes%20automatizados-1F5B4B?style=flat-square&logo=jest&logoColor=white) |
+| **Pagamentos** | ![Stripe](https://img.shields.io/badge/Stripe-1F5B4B?style=flat-square&logo=stripe&logoColor=white) ![Pix](https://img.shields.io/badge/Pix-1F5B4B?style=flat-square&logo=pix&logoColor=white) |
+| **Também** | ![Claude Code](https://img.shields.io/badge/Claude%20Code-F2C14E?style=flat-square&logoColor=163F35) ![Extensões Chrome](https://img.shields.io/badge/Extens%C3%B5es%20Chrome-F2C14E?style=flat-square&logo=googlechrome&logoColor=163F35) ![Arduino](https://img.shields.io/badge/Arduino-F2C14E?style=flat-square&logo=arduino&logoColor=163F35) |
 
 ---
 
@@ -46,11 +32,11 @@ A correção não devolve a ficha inteira: a líder marca só os campos errados,
 
 ---
 
-## 🔒 Dados das clientes
+## 🔒 Como tratamos dado sensível
 
-- **Cifrados no banco**, com busca por índice cego — ninguém lê CPF direto na base.
+- **Cifrado no banco**, com busca por índice cego — ninguém lê CPF direto na base.
 - **Anexos conferidos** pelo tipo real do arquivo, não pela extensão do nome.
-- **LGPD**: consentimento registrado na própria ficha, com uso de imagem em separado.
+- **LGPD**: consentimento registrado no próprio cadastro, com uso de imagem em separado.
 
 ---
 
@@ -61,10 +47,4 @@ A correção não devolve a ficha inteira: a líder marca só os campos errados,
 - Testes de ponta a ponta em **Cypress** contra o ambiente no ar.
 - Nada vai para produção com a esteira vermelha.
 
----
-
-## 📬 Onde encontrar
-
-**Fichário** · [fichario.figueolis.com.br](https://fichario.figueolis.com.br) · [painel da líder](https://painel-fichario.figueolis.com.br)
-
-<sub>Feito no Brasil 🇧🇷</sub>
+<sub>São Paulo, Brasil 🇧🇷</sub>
