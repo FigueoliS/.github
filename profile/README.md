@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
-  <img alt="Figueoli'S — engenharia de software sob medida" src="./banner-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./banner-escuro.svg">
+  <img alt="Figueoli'S — engenharia de software sob medida" src="./banner-claro.svg">
 </picture>
 
 ### Engenharia de software sob medida
