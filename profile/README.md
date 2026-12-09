@@ -3,9 +3,39 @@
   <img alt="Figueoli'S — engenharia de software sob medida" src="./banner-claro.svg">
 </picture>
 
-### Engenharia de software sob medida
+### Engenharia de software sob demanda
 
-Sistemas web do primeiro formulário ao deploy: API, painel, integração com o que já existe e a esteira que mantém tudo de pé. São Paulo, Brasil.
+A gente entra no projeto do cliente e entrega software funcionando: sistema novo, sistema antigo que precisa andar de novo, integração com o que já existe. Trabalhamos na stack e na infraestrutura que o cliente já usa — não vendemos arquitetura de prateleira. São Paulo, Brasil.
+
+---
+
+## 🧱 O que entregamos
+
+- **Sistema do zero** — do primeiro formulário ao deploy: API, banco, painel e o que o cliente acessa.
+- **Evolução do que já existe** — entrar em código que já roda, entender e continuar, sem reescrever tudo por esporte.
+- **Integração** — ligar sistemas que não foram feitos para conversar, inclusive portais antigos sem API.
+- **Automação** — tirar da mão o que é repetitivo: preenchimento, importação, conferência, rotina que alguém faz toda semana.
+- **Dado sensível** — CPF, documentos e anexos tratados com cifra no banco e LGPD desde o primeiro campo.
+
+---
+
+## 🤝 Como trabalhamos
+
+- **A stack é a do cliente.** Monorepo ou vários repositórios, Vercel, AWS, Azure, servidor próprio, o que estiver rodando. A gente se adapta ao que existe; onde não existe nada ainda, a gente propõe e explica o porquê.
+- **Entrega em pedaços que funcionam.** Nada de sumir três meses e voltar com um pacote fechado — o cliente vê de pé e usa antes do fim.
+- **Teste e esteira junto com o código.** Lint, tipos, teste automatizado e build no mesmo commit, no nível que o projeto pede.
+- **Escrito para quem vai usar.** Interface e mensagem de erro em português de gente, não de sistema.
+- **O código é do cliente.** Repositório, credenciais e documentação ficam com quem pagou, do primeiro dia.
+
+---
+
+## 📦 Produtos próprios
+
+Quando a mesma necessidade aparece em mais de um cliente, ela vira produto nosso — pronto para usar, sem projeto do zero.
+
+| Produto | O que resolve |
+|---|---|
+| **[Fichário](https://painel-fichario.figueolis.com.br/)** | Cadastro sem papel para revenda direta: a cliente preenche pelo celular e anexa os documentos, a líder confere e pede correção dos campos errados, e uma extensão do Chrome leva a ficha aprovada para o portal da marca. |
 
 ---
 
@@ -20,31 +50,4 @@ Sistemas web do primeiro formulário ao deploy: API, painel, integração com o 
 | **Pagamentos** | ![Stripe](https://img.shields.io/badge/Stripe-1F5B4B?style=flat-square&logo=stripe&logoColor=white) ![Pix](https://img.shields.io/badge/Pix-1F5B4B?style=flat-square&logo=pix&logoColor=white) |
 | **Também** | ![Claude Code](https://img.shields.io/badge/Claude%20Code-F2C14E?style=flat-square&logoColor=163F35) ![Extensões Chrome](https://img.shields.io/badge/Extens%C3%B5es%20Chrome-F2C14E?style=flat-square&logo=googlechrome&logoColor=163F35) ![Arduino](https://img.shields.io/badge/Arduino-F2C14E?style=flat-square&logo=arduino&logoColor=163F35) |
 
----
-
-## 🎯 No que a gente é boa
-
-- **Portais antigos que ninguém mais mexe.** Automação de navegador que preenche o que já existe, sem API e sem pedir mudança na outra ponta.
-- **Formulário que a pessoa termina.** Pensado no celular, com máscara, CEP, câmera e salvamento do que já foi digitado.
-- **Dado sensível levado a sério.** CPF, RG e documentos de gente de verdade, com LGPD desde o primeiro campo.
-- **Assinatura funcionando.** Pix e cartão pelo Stripe, cobrança, lembretes e liberação de acesso sem ninguém no meio.
-- **Português de quem usa.** Interface e mensagens de erro para quem não é de tecnologia.
-
----
-
-## 🔒 Como tratamos dado sensível
-
-- **Cifrado no banco**, com busca por índice cego — ninguém lê CPF direto na base.
-- **Anexos conferidos** pelo tipo real do arquivo, não pela extensão do nome.
-- **LGPD**: consentimento registrado no próprio cadastro, com uso de imagem em separado.
-
----
-
-## 🛠️ Como a gente trabalha
-
-- Monorepo em **pnpm**, deploy na **Vercel**.
-- **GitHub Actions** a cada push: lint, tipos, testes e cobertura mínima de 90% na API.
-- Testes de ponta a ponta em **Cypress** contra o ambiente no ar.
-- Nada vai para produção com a esteira vermelha.
-
-<sub>São Paulo, Brasil 🇧🇷</sub>
+<sub>Não achou sua stack aqui? Pergunte. A lista é o que já rodou em produção, não o limite.</sub>
